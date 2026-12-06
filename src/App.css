@@ -1,0 +1,193 @@
+/* Custom styling tokens and layout for CW-06 React Fundamentals */
+:root {
+    --page-bg: #f4f1eb;
+    --card-bg: #fffdf9;
+    --card-border: #d8d0c3;
+    --title-color: #241f1a;
+    --text-color: #362f28;
+    --muted-color: #5e5449;
+    --accent-color: #2c6b4f;
+    --accent-hover: #21523c;
+    --surface-tint: #eef3ef;
+    --card-radius: 14px;
+    --space-md: 22px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.App {
+    min-height: 100vh;
+    padding: 32px 16px 48px;
+}
+
+.app-shell {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hello-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-left: 5px solid var(--accent-color);
+    border-radius: var(--card-radius);
+    padding: var(--space-md);
+}
+
+.hello-card h1 {
+    margin: 0 0 6px;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--title-color);
+}
+
+.hello-subtitle {
+    margin: 0;
+    font-size: 0.98rem;
+    color: var(--muted-color);
+}
+
+.task-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--card-radius);
+    padding: var(--space-md);
+    box-shadow: 0 2px 8px rgba(36, 31, 26, 0.05);
+}
+
+.task-card h2 {
+    margin: 0 0 14px;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--title-color);
+}
+
+.counter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.counter h2 {
+    margin: 0;
+}
+
+.count-display {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    background-color: var(--surface-tint);
+    border: 1px solid #c6d8cd;
+    border-radius: 10px;
+    padding: 6px 20px;
+    min-width: 76px;
+    text-align: center;
+}
+
+.counter-btn {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.counter-btn:hover {
+    background-color: var(--accent-hover);
+}
+
+.counter-btn:focus,
+.search-input:focus,
+.filter-controls .btn:focus {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 2px;
+}
+
+.filter-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.filter-controls .btn-default {
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+    border-color: #bfb5a5;
+    color: var(--title-color);
+    background-color: #f8f5ef;
+}
+
+.search-input {
+    flex: 1 1 240px;
+    padding: 8px 12px;
+    font-size: 0.96rem;
+    border: 1px solid #bfb5a5;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: var(--title-color);
+}
+
+.filter-summary {
+    margin: 0 0 12px;
+    font-size: 0.92rem;
+    color: var(--muted-color);
+}
+
+.empty-state {
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #faf6ee;
+    border: 1px dashed var(--card-border);
+    color: var(--muted-color);
+}
+
+.produce-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 10px;
+}
+
+.produce-item {
+    padding: 10px 14px;
+    background-color: var(--surface-tint);
+    border: 1px solid #cddbd2;
+    border-radius: 8px;
+    font-weight: 500;
+    color: var(--title-color);
+}
+
+@media (max-width: 540px) {
+    .counter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .produce-list {
+        grid-template-columns: 1fr;
+    }
+}
