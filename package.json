@@ -1,0 +1,46 @@
+{
+  "name": "cw06-react-app",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://rajanshxrma.github.io/cw06-react-app",
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "12.1.5",
+    "bootstrap": "3.4.1",
+    "react": "16.14.0",
+    "react-bootstrap": "0.32.4",
+    "react-dom": "16.14.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-keywords": "^5.1.0",
+    "gh-pages": "^6.2.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
